@@ -1,11 +1,11 @@
-# FitPlan · Seguimiento de entrenamientos
+# Fitness Plan · Seguimiento de entrenamientos
 
 App en React para explorar entrenamientos, ver su detalle y armar un plan personal. El listado viene de una **API REST** y el detalle de una **API GraphQL**, ambas simuladas con **MSW**.
 
 Actividad sumativa Semana 8 · **Desarrollo Frontend II** · Duoc UC.
 
 <p align="center">
-  <img src="docs/evidencias/inicio.png" alt="Página de inicio de FitPlan" width="700">
+  <img src="docs/evidencias/inicio.png" alt="Página de inicio de Fitness Plan" width="700">
 </p>
 
 ## Funcionalidades
